@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinasi Wisata – WisataSemarang</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Wisata<span>Semarang</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="destinasi.html" class="active">Destinasi Wisata</a></li>
+    <li><a href="galeri.html">Galeri</a></li>
+    <li><a href="peta.html">Peta Lokasi</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="page-content">
+
+  <!-- BANNER -->
+  <section class="page-banner">
+    <span class="eyebrow">✦ Jelajahi Semarang</span>
+    <h1>Destinasi Wisata</h1>
+    <p>50+ destinasi pilihan di Kota Semarang untuk setiap jenis wisatawan.</p>
+  </section>
+
+  <!-- CARDS DESTINASI -->
+  <section class="section section-krem">
+    <div class="section-head">
+      <span class="eyebrow">✦ Kategori Wisata</span>
+      <h2>Temukan Destinasi Favoritmu</h2>
+      <p>Dari sejarah, alam, religi, hingga kuliner — Semarang punya semuanya.</p>
+    </div>
+    <div class="cards-grid">
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#c9973a,#8b4513);">🏯</div>
+        <div class="card-body">
+          <span class="card-tag">Sejarah</span>
+          <h3>Kota Lama Semarang</h3>
+          <p>Kawasan bersejarah berusia lebih dari 300 tahun dengan arsitektur kolonial Belanda yang terawat indah.</p>
+          <div class="card-meta"><span>📍 Semarang Tengah</span><span>🎟️ Gratis</span><span>⭐ 4.8</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#e63946,#9d0208);">⛩️</div>
+        <div class="card-body">
+          <span class="card-tag">Religi</span>
+          <h3>Kelenteng Sam Poo Kong</h3>
+          <p>Kompleks kelenteng megah peninggalan Laksamana Cheng Ho, simbol akulturasi budaya Tionghoa dan Jawa.</p>
+          <div class="card-meta"><span>📍 Simongan</span><span>🎟️ Rp 10.000</span><span>⭐ 4.7</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#118ab2,#073b4c);">🌊</div>
+        <div class="card-body">
+          <span class="card-tag">Alam & Bahari</span>
+          <h3>Pantai Marina</h3>
+          <p>Pantai urban dengan view laut terbuka, wahana permainan air, dan area jogging yang sejuk di pagi hari.</p>
+          <div class="card-meta"><span>📍 Tawangsari</span><span>🎟️ Rp 5.000</span><span>⭐ 4.5</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#2d6a4f,#1b4332);">🌿</div>
+        <div class="card-body">
+          <span class="card-tag">Alam</span>
+          <h3>Goa Kreo</h3>
+          <p>Goa alami yang dihuni ratusan kera ekor panjang, dikelilingi hutan tropis dan waduk Jatibarang yang menawan.</p>
+          <div class="card-meta"><span>📍 Mijen</span><span>🎟️ Rp 10.000</span><span>⭐ 4.4</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#6a0572,#3a0045);">🎡</div>
+        <div class="card-body">
+          <span class="card-tag">Hiburan</span>
+          <h3>Taman Margasatwa Mangkang</h3>
+          <p>Kebun binatang modern dengan koleksi satwa lengkap, wahana anak, dan area edukasi lingkungan hidup.</p>
+          <div class="card-meta"><span>📍 Mangkang</span><span>🎟️ Rp 20.000</span><span>⭐ 4.3</span></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-placeholder" style="background:linear-gradient(135deg,#f4a261,#e76f51);">🕌</div>
+        <div class="card-body">
+          <span class="card-tag">Religi</span>
+          <h3>Masjid Agung Jawa Tengah</h3>
+          <p>Masjid megah berkapasitas 15.000 jamaah dengan arsitektur perpaduan Jawa, Arab, dan Romawi yang spektakuler.</p>
+          <div class="card-meta"><span>📍 Gayamsari</span><span>🎟️ Gratis</span><span>⭐ 4.9</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TABEL DAFTAR WISATA -->
+  <section class="section section-putih">
+    <div class="section-head">
+      <span class="eyebrow">✦ Ringkasan Lengkap</span>
+      <h2>Daftar Destinasi Wisata Semarang</h2>
+      <p>Informasi lengkap destinasi wisata beserta jam buka, harga, dan kategorinya.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Destinasi</th>
+            <th>Kategori</th>
+            <th>Lokasi</th>
+            <th>Jam Buka</th>
+            <th>Tiket Masuk</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>Kota Lama Semarang</strong></td>
+            <td>Sejarah & Budaya</td>
+            <td>Semarang Tengah</td>
+            <td>24 Jam</td>
+            <td>Gratis</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>Kelenteng Sam Poo Kong</strong></td>
+            <td>Religi</td>
+            <td>Simongan</td>
+            <td>08.00 – 20.00</td>
+            <td>Rp 10.000</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>Pantai Marina</strong></td>
+            <td>Alam & Bahari</td>
+            <td>Tawangsari</td>
+            <td>07.00 – 18.00</td>
+            <td>Rp 5.000</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><strong>Goa Kreo</strong></td>
+            <td>Alam</td>
+            <td>Mijen</td>
+            <td>08.00 – 17.00</td>
+            <td>Rp 10.000</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><strong>Taman Margasatwa Mangkang</strong></td>
+            <td>Hiburan</td>
+            <td>Mangkang</td>
+            <td>08.00 – 17.00</td>
+            <td>Rp 20.000</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td><strong>Masjid Agung Jawa Tengah</strong></td>
+            <td>Religi</td>
+            <td>Gayamsari</td>
+            <td>24 Jam</td>
+            <td>Gratis</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td><strong>Museum Ronggowarsito</strong></td>
+            <td>Sejarah & Edukasi</td>
+            <td>Gajah Mungkur</td>
+            <td>08.00 – 16.00</td>
+            <td>Rp 5.000</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td><strong>Lawang Sewu</strong></td>
+            <td>Sejarah</td>
+            <td>Simpang Lima</td>
+            <td>07.00 – 21.00</td>
+            <td>Rp 20.000</td>
+            <td><span class="badge badge-yellow">Renovasi Parsial</span></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td><strong>Bukit Gombel</strong></td>
+            <td>Alam & Panorama</td>
+            <td>Banyumanik</td>
+            <td>06.00 – 22.00</td>
+            <td>Gratis</td>
+            <td><span class="badge badge-green">Buka</span></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td><strong>Gereja Blenduk</strong></td>
+            <td>Sejarah & Religi</td>
+            <td>Kota Lama</td>
+            <td>07.00 – 18.00</td>
+            <td>Gratis</td>
+            <td><span class="badge badge-blue">Hanya Hari Tertentu</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>WisataSemarang</h3>
+        <p>Portal informasi wisata resmi Kota Semarang. Temukan, rencanakan, dan nikmati pengalaman terbaik di Kota Atlas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="destinasi.html">Destinasi Wisata</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="peta.html">Peta Lokasi</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="#">📧 info@wisatasemarang.id</a></li>
+          <li><a href="#">📞 024-1234567</a></li>
+          <li><a href="#">📍 Semarang, Jawa Tengah</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 WisataSemarang — Dibuat dengan ❤️ untuk Kota Atlas</p>
+    </div>
+  </footer>
+</div>
+
+<script>function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>

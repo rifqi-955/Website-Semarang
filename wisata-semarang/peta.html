@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peta Lokasi – WisataSemarang</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">Wisata<span>Semarang</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="destinasi.html">Destinasi Wisata</a></li>
+    <li><a href="galeri.html">Galeri</a></li>
+    <li><a href="peta.html" class="active">Peta Lokasi</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-content">
+
+  <section class="page-banner">
+    <span class="eyebrow">✦ Navigasi Wisata</span>
+    <h1>Peta Lokasi</h1>
+    <p>Temukan lokasi semua destinasi wisata Semarang dengan mudah dan akurat.</p>
+  </section>
+
+  <section class="section section-krem">
+    <div class="section-head">
+      <span class="eyebrow">✦ Lokasi Semarang</span>
+      <h2>Peta Kota Semarang</h2>
+      <p>Semarang terletak di pesisir utara Jawa Tengah, mudah dijangkau dari berbagai kota besar.</p>
+    </div>
+
+    <!-- EMBED GOOGLE MAPS -->
+    <div class="peta-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126750.04283897985!2d110.28967937529793!3d-7.002509939688617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708b4d3f0d024d%3A0x1e0432b9da5cb9f!2sSemarang%2C%20Kota%20Semarang%2C%20Jawa%20Tengah!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Peta Kota Semarang">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- LOKASI DESTINASI -->
+  <section class="section section-putih">
+    <div class="section-head">
+      <span class="eyebrow">✦ Titik Wisata</span>
+      <h2>Lokasi Destinasi Utama</h2>
+      <p>Klik koordinat untuk membuka Google Maps dan mendapatkan petunjuk arah.</p>
+    </div>
+
+    <div class="lokasi-list">
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">🏯</div>
+        <div>
+          <h4>Kota Lama Semarang</h4>
+          <p>Jl. Letjen Suprapto, Semarang Utara</p>
+          <a href="https://maps.google.com/?q=Kota+Lama+Semarang" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">⛩️</div>
+        <div>
+          <h4>Kelenteng Sam Poo Kong</h4>
+          <p>Jl. Simongan No.129, Semarang Barat</p>
+          <a href="https://maps.google.com/?q=Sam+Poo+Kong+Semarang" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">🌊</div>
+        <div>
+          <h4>Pantai Marina</h4>
+          <p>Jl. Yos Sudarso, Tawangsari, Semarang Utara</p>
+          <a href="https://maps.google.com/?q=Pantai+Marina+Semarang" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">🌿</div>
+        <div>
+          <h4>Goa Kreo</h4>
+          <p>Jl. Goa Kreo, Kandri, Gunung Pati</p>
+          <a href="https://maps.google.com/?q=Goa+Kreo+Semarang" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">🕌</div>
+        <div>
+          <h4>Masjid Agung Jawa Tengah</h4>
+          <p>Jl. Gajah Raya No.128, Sambirejo</p>
+          <a href="https://maps.google.com/?q=Masjid+Agung+Jawa+Tengah" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-icon">🏛️</div>
+        <div>
+          <h4>Lawang Sewu</h4>
+          <p>Jl. Pemuda, Sekayu, Semarang Tengah</p>
+          <a href="https://maps.google.com/?q=Lawang+Sewu+Semarang" target="_blank"
+             style="color:var(--hijau-mid); font-size:.82rem; font-weight:600;">
+            📍 Buka di Maps →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CARA MENCAPAI SEMARANG -->
+  <section class="section section-hijau">
+    <div class="section-head">
+      <span class="eyebrow" style="color:var(--emas);">✦ Transportasi</span>
+      <h2>Cara Menuju Semarang</h2>
+      <p style="color:rgba(255,255,255,.75);">Semarang mudah dijangkau dari berbagai kota besar di Indonesia.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card" style="background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);">
+        <div class="card-body">
+          <div style="font-size:2rem; margin-bottom:.8rem;">✈️</div>
+          <h3 style="color:var(--emas);">Pesawat</h3>
+          <p style="color:rgba(255,255,255,.75);">Bandara Internasional Ahmad Yani melayani penerbangan dari Jakarta, Surabaya, Bali, Medan, dan kota-kota besar lainnya. Jarak ke pusat kota hanya ±15 menit.</p>
+        </div>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);">
+        <div class="card-body">
+          <div style="font-size:2rem; margin-bottom:.8rem;">🚂</div>
+          <h3 style="color:var(--emas);">Kereta Api</h3>
+          <p style="color:rgba(255,255,255,.75);">Stasiun Tawang dan Stasiun Poncol melayani rute dari Jakarta, Yogyakarta, Surabaya, dan kota lainnya. Tersedia kereta ekonomi hingga eksekutif.</p>
+        </div>
+      </div>
+      <div class="card" style="background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12);">
+        <div class="card-body">
+          <div style="font-size:2rem; margin-bottom:.8rem;">🚌</div>
+          <h3 style="color:var(--emas);">Bus</h3>
+          <p style="color:rgba(255,255,255,.75);">Terminal Terboyo melayani bus antar kota antar provinsi (AKAP) dari berbagai wilayah Jawa, Bali, dan Sumatera dengan tarif terjangkau.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>WisataSemarang</h3>
+        <p>Portal informasi wisata resmi Kota Semarang. Temukan, rencanakan, dan nikmati pengalaman terbaik di Kota Atlas.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="destinasi.html">Destinasi Wisata</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="peta.html">Peta Lokasi</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <ul>
+          <li><a href="#">📧 info@wisatasemarang.id</a></li>
+          <li><a href="#">📞 024-1234567</a></li>
+          <li><a href="#">📍 Semarang, Jawa Tengah</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 WisataSemarang — Dibuat dengan ❤️ untuk Kota Atlas</p>
+    </div>
+  </footer>
+</div>
+
+<script>function toggleNav(){document.getElementById('navLinks').classList.toggle('open');}</script>
+</body>
+</html>
